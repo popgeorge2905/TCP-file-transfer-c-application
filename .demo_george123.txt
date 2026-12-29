@@ -1,0 +1,8 @@
+Arbore fisiere pentru 'george123':
+ [laborator_so/]
+  |-- server.c (4210 octeti)
+  |-- Smart Home Technology_ The Internet of Things Revolution.pptx (3077116 octeti)
+  |-- client_net.c (3594 octeti)
+ [documentatie/]
+  |-- raport.pdf (18500 octeti)
+ readme.txt (512 octeti)

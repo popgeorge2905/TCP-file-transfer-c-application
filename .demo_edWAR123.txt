@@ -1,0 +1,7 @@
+Arbore fisiere pentru 'edWAR123':
+ [laborator_so/]
+  |-- server.c (4210 octeti)
+  |-- client_net.c (3180 octeti)
+ [documentatie/]
+  |-- raport.pdf (18500 octeti)
+ readme.txt (512 octeti)
